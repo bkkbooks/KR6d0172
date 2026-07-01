@@ -1,0 +1,134 @@
+canonical_identifier: bkk:krp/KR6d0172/P/v1
+canonical_location: https://kanripo.org/bkk/KR6d0172/P/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 天台四教儀集註（選錄「集註」本文）
+  identifiers:
+    krp: KR6d0172
+    cbeta: P189n1629
+    cbeta_old_id: P189n1629
+    authorityid: CA0008314
+    json_key: P1629
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/P/P189/P189n1629.xml
+    old_id: P189n1629
+  edition:
+    short: P
+assets:
+  parts:
+  - {seq: 0, filename: KR6d0172_000-P.yaml, hash: 'sha256:e0814d9320e37464b98ff43c71d9102dd7bbe7c01835f7d868d4e6d9a7cd6f2d'}
+  - {seq: 2, filename: KR6d0172_002-P.yaml, hash: 'sha256:680b540fb9f7b83f82600a9ae577fecac68501de623756a94c90800ebe6ca692'}
+  - {seq: 3, filename: KR6d0172_003-P.yaml, hash: 'sha256:ad45d8d5ae799b5b2a88f8f5a82263a919b1300db5e2063dffb3c9aae20c211c'}
+  - {seq: 4, filename: KR6d0172_004-P.yaml, hash: 'sha256:0166f1fb4e9b5a2c73672a93305ce42520c0cdde50f17a5d6b035e6d1e2aa0cd'}
+  - {seq: 5, filename: KR6d0172_005-P.yaml, hash: 'sha256:18ac48b08d425fd0dbae1687e24a30b3a83938145ae4750ab2e42ac220f4e82a'}
+  - {seq: 6, filename: KR6d0172_006-P.yaml, hash: 'sha256:5dff9446633db0be2e52ba5695adfc9beeddfa162f724b1ab7ea9cf94d0a05e4'}
+  - {seq: 7, filename: KR6d0172_007-P.yaml, hash: 'sha256:bfd357f82b4c1275abfa1b1972dec925d39cf5d0a9e5c670a89e68c71b04e43a'}
+  - {seq: 8, filename: KR6d0172_008-P.yaml, hash: 'sha256:3c7e8acdb03b550b052388ac97999c11dfcd6a9cbd0499c0bca7e5dbcc76c01d'}
+  - {seq: 9, filename: KR6d0172_009-P.yaml, hash: 'sha256:eb7ae98caf9810a61fafc6eca7fb7453a61a826e17eee5faf6e99a1727547f94'}
+  - {seq: 10, filename: KR6d0172_010-P.yaml, hash: 'sha256:009464d0d334676b4b8e10f3870e8ab18dd6d907cbcbdbf52190eb6e2bb6a239'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6d0172_000-P.markers.yaml, hash: 'sha256:dbeedbd1a3ad153cecb13453a656066f2774bc3ef5ce021fb846e3e72432851e'}
+  - {seq: 2, role: markers, filename: assets/KR6d0172_002-P.markers.yaml, hash: 'sha256:0bba2bcd1c55bca89a81ea258cb55dad4bf10d06b020aa857718d25840a5d26f'}
+  - {seq: 3, role: markers, filename: assets/KR6d0172_003-P.markers.yaml, hash: 'sha256:4e0149346de35d6f03a21dfe85bd7f6bbc1edbc6af56b22f528780e2d0e3cf98'}
+  - {seq: 4, role: markers, filename: assets/KR6d0172_004-P.markers.yaml, hash: 'sha256:636bd088faa4c1b536a09d8864405ea5de5911cc9008dd0187a3da86812dcd5d'}
+  - {seq: 5, role: markers, filename: assets/KR6d0172_005-P.markers.yaml, hash: 'sha256:dd4ccb6fce8f19038be59daf99bd346f804fe5d9c4c6f6d3f1e07cb4ab7742b6'}
+  - {seq: 6, role: markers, filename: assets/KR6d0172_006-P.markers.yaml, hash: 'sha256:3267966df7115b09a702bf020428395cc029f195503eb0968fd822385befddd1'}
+  - {seq: 7, role: markers, filename: assets/KR6d0172_007-P.markers.yaml, hash: 'sha256:a01ba5b04db93e15966ac0bc5cc5b3b7a08f3e776a6936723d55401d75f40eb0'}
+  - {seq: 8, role: markers, filename: assets/KR6d0172_008-P.markers.yaml, hash: 'sha256:1c32e69730a033957fb53b6028e1fde07545360b176fd1b186667e47c0a43903'}
+  - {seq: 9, role: markers, filename: assets/KR6d0172_009-P.markers.yaml, hash: 'sha256:5ba39245f72f9d259a6c40b17052020727cdb32ce0f84a9cf99c3d83d49d5f08'}
+  - {seq: 10, role: markers, filename: assets/KR6d0172_010-P.markers.yaml, hash: 'sha256:a1151bb2b72cf937358a219ed2d939af10af32f8c3b9a1cce26d48a9ee437616'}
+table_of_contents:
+- ref:
+    seq: 2
+    marker_id: KR6d0172_P_002-juan-start
+    span:
+    - body
+    - 0
+    - 8708
+  label: 天台四教儀集註卷第二　　　　　稼二
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6d0172_P_003-juan-start
+    span:
+    - body
+    - 0
+    - 8246
+  label: 天台四教儀集註卷第三　　　　　稼三
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6d0172_P_004-juan-start
+    span:
+    - body
+    - 0
+    - 9561
+  label: 天台四教儀集註卷第四　　　　　稼四
+  type: juan
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6d0172_P_005-juan-start
+    span:
+    - body
+    - 0
+    - 6899
+  label: 天台四教儀集註卷第五　　　　　稼五
+  type: juan
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6d0172_P_006-juan-start
+    span:
+    - body
+    - 0
+    - 8194
+  label: 天台四教儀集註卷第六　　　　　稼六
+  type: juan
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6d0172_P_007-juan-start
+    span:
+    - body
+    - 0
+    - 9001
+  label: 天台四教儀集註卷第七　　　　　稼七
+  type: juan
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6d0172_P_008-juan-start
+    span:
+    - body
+    - 0
+    - 8431
+  label: 天台四教儀集註卷第八　　　　　稼八
+  type: juan
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6d0172_P_009-juan-start
+    span:
+    - body
+    - 0
+    - 9224
+  label: 天台四教儀集註卷第九　　　　　稼九
+  type: juan
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6d0172_P_010-juan-start
+    span:
+    - body
+    - 0
+    - 11415
+  label: 天台四教儀集註卷第十　　　　　稼十
+  type: juan
+  level: 1
+hash: sha256:c7d3311ef68ee9d708d704ce3bb17e2dc2912d3d3cde75c1b1ae7f97445863cd

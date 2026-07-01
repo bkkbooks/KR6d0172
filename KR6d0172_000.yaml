@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6d0172/p/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 天台四教儀集註（選錄「集註」本文）
+  edition:
+    short: p
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/P/P189/P189n1629.xml
+    old_id: P189n1629
+hash: sha256:e0814d9320e37464b98ff43c71d9102dd7bbe7c01835f7d868d4e6d9a7cd6f2d
