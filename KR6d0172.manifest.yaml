@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6d0172/v1
 canonical_location: https://kanripo.org/bkk/KR6d0172/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 天台四教儀集註（選錄「集註」本文）
   identifiers:
@@ -22,26 +22,26 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6d0172_000.yaml, hash: 'sha256:e0814d9320e37464b98ff43c71d9102dd7bbe7c01835f7d868d4e6d9a7cd6f2d'}
-  - {seq: 2, filename: KR6d0172_002.yaml, hash: 'sha256:680b540fb9f7b83f82600a9ae577fecac68501de623756a94c90800ebe6ca692'}
-  - {seq: 3, filename: KR6d0172_003.yaml, hash: 'sha256:ad45d8d5ae799b5b2a88f8f5a82263a919b1300db5e2063dffb3c9aae20c211c'}
-  - {seq: 4, filename: KR6d0172_004.yaml, hash: 'sha256:0166f1fb4e9b5a2c73672a93305ce42520c0cdde50f17a5d6b035e6d1e2aa0cd'}
-  - {seq: 5, filename: KR6d0172_005.yaml, hash: 'sha256:18ac48b08d425fd0dbae1687e24a30b3a83938145ae4750ab2e42ac220f4e82a'}
-  - {seq: 6, filename: KR6d0172_006.yaml, hash: 'sha256:5dff9446633db0be2e52ba5695adfc9beeddfa162f724b1ab7ea9cf94d0a05e4'}
-  - {seq: 7, filename: KR6d0172_007.yaml, hash: 'sha256:bfd357f82b4c1275abfa1b1972dec925d39cf5d0a9e5c670a89e68c71b04e43a'}
-  - {seq: 8, filename: KR6d0172_008.yaml, hash: 'sha256:3c7e8acdb03b550b052388ac97999c11dfcd6a9cbd0499c0bca7e5dbcc76c01d'}
-  - {seq: 9, filename: KR6d0172_009.yaml, hash: 'sha256:eb7ae98caf9810a61fafc6eca7fb7453a61a826e17eee5faf6e99a1727547f94'}
-  - {seq: 10, filename: KR6d0172_010.yaml, hash: 'sha256:009464d0d334676b4b8e10f3870e8ab18dd6d907cbcbdbf52190eb6e2bb6a239'}
+  - {seq: 2, filename: KR6d0172_002.yaml, hash: 'sha256:6f9273eeb717103a11362bf9ed5d321badb848a77c3f03f0c40ffffb3815ff0f'}
+  - {seq: 3, filename: KR6d0172_003.yaml, hash: 'sha256:5e8c7a011cac25136069417adc9edb64ca07df65c1154276ca0534d0ce7b6604'}
+  - {seq: 4, filename: KR6d0172_004.yaml, hash: 'sha256:84851dca8be3d2437ee9757deb526296da3d08aadca957eae335f8fcb89c9861'}
+  - {seq: 5, filename: KR6d0172_005.yaml, hash: 'sha256:599b7936ef712dbe4155a65a91cea5876e4a2d5b67c934d8ff181101a38e4035'}
+  - {seq: 6, filename: KR6d0172_006.yaml, hash: 'sha256:1c1f53195c94071e5f9b8669d99825646d295ec377698a538cd8782b58fa1e34'}
+  - {seq: 7, filename: KR6d0172_007.yaml, hash: 'sha256:affa09e7d85276ffb9f7531e6be65e65c9a01cbb413658a7a332baa266457d2c'}
+  - {seq: 8, filename: KR6d0172_008.yaml, hash: 'sha256:f75ed04b45fe7d3a541f2da2002f34c5b02934ddc3563e70e3887cf3abde1cad'}
+  - {seq: 9, filename: KR6d0172_009.yaml, hash: 'sha256:cd605ba1a39583667b2b2a31ab2aba84861ed8d11602a9c3a29eb75efce87a64'}
+  - {seq: 10, filename: KR6d0172_010.yaml, hash: 'sha256:a44ea36d0978e5ea45b3498a288a130eb966dcb9aef1b4a86d8548af580ed203'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6d0172_000.markers.yaml, hash: 'sha256:22c8d6cbb958cca2111e940b985e24e2a131ec0c32e4238ffd0dff92d36b8b51'}
-  - {seq: 2, role: markers, filename: assets/KR6d0172_002.markers.yaml, hash: 'sha256:7828942aac93a38495e240232bcb573ce93a89885a4af22aec46c570ba1fc304'}
-  - {seq: 3, role: markers, filename: assets/KR6d0172_003.markers.yaml, hash: 'sha256:1b5af4913f0f48f5ffc4d9c37086e56a2b4e8876e372fd1a35861d506f86f9fe'}
-  - {seq: 4, role: markers, filename: assets/KR6d0172_004.markers.yaml, hash: 'sha256:6863f73d1e3088861d171642ccbe1a3f52cbbe1ad54b6206d58a1b05e6ad3aa2'}
-  - {seq: 5, role: markers, filename: assets/KR6d0172_005.markers.yaml, hash: 'sha256:b85742706fd4aded37064122551e843509c22f0e17325c49ccf9b53652b99f7a'}
-  - {seq: 6, role: markers, filename: assets/KR6d0172_006.markers.yaml, hash: 'sha256:5417ed8739208d61568d2ad9000fe7085f6f9b5974b3bc3adda395647f7c1b58'}
-  - {seq: 7, role: markers, filename: assets/KR6d0172_007.markers.yaml, hash: 'sha256:2febf1cdf4b2f0d8eb3ae969734cb36f32b58ad2ebebece3d26dda09304ff3fc'}
-  - {seq: 8, role: markers, filename: assets/KR6d0172_008.markers.yaml, hash: 'sha256:0dee1c5a629840f69e8d82da787dfef446ff923679cdca23a974cb7012b2114e'}
-  - {seq: 9, role: markers, filename: assets/KR6d0172_009.markers.yaml, hash: 'sha256:86a1d0142666aea243e127d245512496007f4215a98b18a3c5f03980e8826aa5'}
-  - {seq: 10, role: markers, filename: assets/KR6d0172_010.markers.yaml, hash: 'sha256:541e6596b75734177fdde692ce8704b710cc4cc7c200cc313ad644fb2064ce97'}
+  - {seq: 2, role: markers, filename: assets/KR6d0172_002.markers.yaml, hash: 'sha256:30d8db200e72d33af38b54210e62cada4449623666706823cbf9a31e176fe856'}
+  - {seq: 3, role: markers, filename: assets/KR6d0172_003.markers.yaml, hash: 'sha256:44a062baf9dfd350c46b3c9ff5c2066027a67521f43f85f654b1098d545b9eb1'}
+  - {seq: 4, role: markers, filename: assets/KR6d0172_004.markers.yaml, hash: 'sha256:4dcae8e683ca9305912e61b41d87866c1702f7ff8e69e5bf6d5ca9ac0147f911'}
+  - {seq: 5, role: markers, filename: assets/KR6d0172_005.markers.yaml, hash: 'sha256:2c58cd87809f5cd3588303a007c323f45ba925ffac648c0775e561944a6bad0e'}
+  - {seq: 6, role: markers, filename: assets/KR6d0172_006.markers.yaml, hash: 'sha256:7bb5871bca22f659f7a79b422a7003bd9fd7e933f0e041b2318dd54b9aa9ae83'}
+  - {seq: 7, role: markers, filename: assets/KR6d0172_007.markers.yaml, hash: 'sha256:f60791c23559e31b689d26ef6bc16df755352b00662d18044551665b8e75600a'}
+  - {seq: 8, role: markers, filename: assets/KR6d0172_008.markers.yaml, hash: 'sha256:a9f95aaeeb3e5d10bc1e8c0afcdc0e34b2358129cb38b22df81725d3b447a11b'}
+  - {seq: 9, role: markers, filename: assets/KR6d0172_009.markers.yaml, hash: 'sha256:f0a97729396375142cbb7adbdeb2734655e8717715eade50a1916bad513bdf32'}
+  - {seq: 10, role: markers, filename: assets/KR6d0172_010.markers.yaml, hash: 'sha256:bdf11cb239de1f8cc35a5ece7f9b2523ffac2e7eab3155a710c36fd2ad1f9cb0'}
 table_of_contents:
 - ref:
     seq: 2
@@ -133,4 +133,7 @@ table_of_contents:
   label: 天台四教儀集註卷第十　　　　　稼十
   type: juan
   level: 1
-hash: sha256:6b99a98e6f62db8f9084e5ba8872e02d53face1d5342030a53016a6b641f6ecd
+hash: sha256:5effbc31ce4249680b29a74c426f9fac625169bd2240ea5aafb864ee427fd7a7
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
